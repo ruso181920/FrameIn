@@ -4,3 +4,19 @@
     box-sizing: border-box;
     
 }
+
+html,
+body,
+#root {
+    min-height: 100%;
+    width: 100%;
+}
+
+body {
+    min-width: 320px;
+}
+
+img,
+video {
+    max-width: 100%;
+}

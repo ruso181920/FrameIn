@@ -1,6 +1,7 @@
 .landingPageContainer {
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
   background:
     linear-gradient(90deg, rgba(8, 18, 48, 0.92) 0%, rgba(8, 18, 48, 0.72) 52%, rgba(8, 18, 48, 0.28) 100%),
     url("/background.png");
@@ -12,10 +13,11 @@
 
 .landingPageContainer nav {
   padding-inline: clamp(1.25rem, 4vw, 4.5rem);
-  padding-block: 1.4rem;
+  padding-block: clamp(0.9rem, 2.5vh, 1.4rem);
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 1rem;
 }
 
 .landingPageContainer nav h2 {
@@ -65,8 +67,10 @@
   display: flex;
   justify-content: space-between;
   padding-inline: clamp(1.25rem, 7vw, 7rem);
-  height: calc(100vh - 96px);
+  min-height: calc(100vh - 96px);
+  min-height: calc(100svh - 96px);
   align-items: center;
+  gap: clamp(1.5rem, 5vw, 5rem);
 }
 
 .landingMainContainer>div:nth-child(1) {
@@ -100,7 +104,7 @@
 .landingMainContainer>div:nth-child(1) div[role='button'] a {
   text-decoration: none;
   color: white;
-  font-size: 1.7rem;
+  font-size: clamp(1.1rem, 2vw, 1.7rem);
 }
 
 .landingMainContainer>div:nth-child(2) img {
@@ -112,8 +116,10 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 82px;
+  min-height: 82px;
   padding-inline: clamp(1rem, 4vw, 4rem);
+  padding-block: 0.75rem;
+  gap: 1rem;
   background: rgba(255, 255, 255, 0.92);
   border-bottom: 1px solid rgba(15, 23, 42, 0.08);
   backdrop-filter: blur(18px);
@@ -129,6 +135,8 @@
   display: flex;
   align-items: center;
   gap: 0.65rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .historyButton {
@@ -156,6 +164,7 @@
 .meetContainer {
   display: flex;
   min-height: calc(100vh - 82px);
+  min-height: calc(100svh - 82px);
   padding: clamp(1.5rem, 5vw, 5rem);
   gap: clamp(2rem, 7vw, 8rem);
   align-items: center;
@@ -172,6 +181,7 @@
 }
 
 .joinCard {
+  width: min(100%, 520px);
   max-width: 520px;
   padding: clamp(1.5rem, 4vw, 3.25rem);
   border-radius: 28px;
@@ -238,12 +248,13 @@
 
 @media (max-width: 900px) {
   .landingPageContainer {
-    overflow-y: auto;
+    overflow: visible;
   }
 
   .landingMainContainer {
-    height: auto;
-    min-height: calc(100vh - 96px);
+    min-height: calc(100vh - 82px);
+    min-height: calc(100svh - 82px);
+    padding-block: 3rem;
   }
 
   .landingMainContainer>div:nth-child(2) {
@@ -253,6 +264,8 @@
   .meetContainer {
     flex-direction: column;
     justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
   }
 
   .leftPanel,
@@ -261,7 +274,78 @@
   }
 
   .rightPanel > img {
+    width: min(100%, 620px);
+  }
+}
+
+@media (max-width: 600px) {
+  .landingPageContainer nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .landingPageContainer nav h2 {
+    font-size: 1.65rem;
+  }
+
+  .landingPageContainer nav .navlist {
     width: 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+  }
+
+  .navLink {
+    padding: 0.65rem 0.55rem;
+  }
+
+  .navLogin {
+    min-width: 72px;
+    padding: 0.65rem 0.9rem;
+  }
+
+  .landingMainContainer {
+    min-height: calc(100vh - 140px);
+    min-height: calc(100svh - 140px);
+    padding-block: 2rem;
+  }
+
+  .landingMainContainer h1 {
+    font-size: clamp(2.7rem, 13vw, 4rem);
+  }
+
+  .landingMainContainer p {
+    font-size: 1.1rem;
+  }
+
+  .meetContainer {
+    min-height: calc(100vh - 72px);
+    min-height: calc(100svh - 72px);
+    padding: 1.25rem;
+    gap: 1.5rem;
+  }
+
+  .joinCard {
+    padding: 1.4rem;
+    border-radius: 20px;
+  }
+
+  .joinCard h1 {
+    font-size: clamp(2.35rem, 11vw, 3.4rem);
+  }
+
+  .joinControls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .joinControls .MuiButton-root {
+    width: 100%;
+    height: 48px;
+  }
+
+  .rightPanel > img {
+    border-radius: 18px;
   }
 }
 
@@ -277,6 +361,7 @@
   align-items: center;
   gap: 1rem;
   margin-bottom: 1.5rem;
+  flex-wrap: wrap;
 }
 
 .historyHeader h1 {
@@ -310,6 +395,7 @@
 .historyCardContent {
   position: relative;
   padding-right: 3.5rem !important;
+  overflow-wrap: anywhere;
 }
 
 .historyDeleteButton {
@@ -373,6 +459,7 @@
 .summaryMeetingCode {
   margin: 0 0 1.5rem;
   color: #71768b;
+  overflow-wrap: anywhere;
 }
 
 .summaryCard {
@@ -392,6 +479,7 @@
   color: #555b72;
   line-height: 1.7;
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .summaryList {
@@ -416,6 +504,7 @@
   background: #f7f7ff;
   color: #6d7287;
   font-size: 0.9rem;
+  overflow-wrap: anywhere;
 }
 
 .actionItemList li strong {
@@ -432,5 +521,66 @@
   text-align: center;
   color: #555b72;
   box-shadow: 0 16px 40px rgba(33, 43, 78, 0.08);
+}
+
+@media (max-width: 600px) {
+  .navBar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding-block: 0.85rem;
+  }
+
+  .homeBrand h2 {
+    font-size: 1.55rem;
+  }
+
+  .homeActions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .historyPage {
+    padding: 1.25rem;
+  }
+
+  .historyHeader {
+    gap: 0.7rem;
+    margin-bottom: 1.1rem;
+  }
+
+  .historyHeader h1 {
+    font-size: clamp(1.75rem, 8vw, 2.3rem);
+  }
+
+  .historyGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .historyEmpty {
+    margin-top: 8vh;
+    padding: 1.5rem;
+  }
+
+  .summaryPage {
+    padding: 1rem;
+  }
+
+  .summaryContent {
+    margin-top: 1rem;
+  }
+
+  .summaryContent h1 {
+    font-size: clamp(2.25rem, 11vw, 3rem);
+  }
+
+  .summaryCard .MuiCardContent-root {
+    padding: 1rem;
+  }
+
+  .summaryMessage {
+    margin: 12vh auto;
+    padding: 1.25rem;
+  }
 }
 
