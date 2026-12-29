@@ -1,0 +1,436 @@
+.landingPageContainer {
+  width: 100vw;
+  height: 100vh;
+  background:
+    linear-gradient(90deg, rgba(8, 18, 48, 0.92) 0%, rgba(8, 18, 48, 0.72) 52%, rgba(8, 18, 48, 0.28) 100%),
+    url("/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  overflow: hidden;
+}
+
+.landingPageContainer nav {
+  padding-inline: clamp(1.25rem, 4vw, 4.5rem);
+  padding-block: 1.4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.landingPageContainer nav h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.landingPageContainer nav .navlist {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+.navLink,
+.navLogin {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  color: white;
+}
+
+.navLink {
+  background: transparent;
+  padding: 0.7rem 0.9rem;
+  font-weight: 700;
+}
+
+.navLinkGuest {
+  color: #ffc28a;
+}
+
+.navLogin {
+  min-width: 88px;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  background: white;
+  color: #101735;
+  font-weight: 800;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.landingMainContainer {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: clamp(1.25rem, 7vw, 7rem);
+  height: calc(100vh - 96px);
+  align-items: center;
+}
+
+.landingMainContainer>div:nth-child(1) {
+  max-width: 670px;
+  font-size: clamp(1.15rem, 2vw, 2.2rem);
+}
+
+.landingMainContainer h1 {
+  max-width: 660px;
+  margin: 0 0 0.5rem;
+  font-size: clamp(3rem, 6vw, 6.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.landingMainContainer p {
+  margin: 1.25rem 0;
+  font-size: clamp(1.1rem, 2vw, 1.8rem);
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] {
+  background: #ff9839;
+  width: fit-content;
+  padding: 0.95rem 1.4rem;
+  border-radius: 14px;
+  margin-top: 1.9rem;
+  box-shadow: 0 16px 40px rgba(255, 152, 57, 0.28);
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.7rem;
+}
+
+.landingMainContainer>div:nth-child(2) img {
+  height: min(64vh, 620px);
+  width: auto;
+}
+
+.navBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 82px;
+  padding-inline: clamp(1rem, 4vw, 4rem);
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.homeBrand h2 {
+  margin: 0;
+  color: #101735;
+  font-size: 1.8rem;
+}
+
+.homeActions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.historyButton {
+  min-height: 38px !important;
+  border-radius: 10px !important;
+  color: #5b6078 !important;
+  text-transform: none !important;
+  font-weight: 700 !important;
+}
+
+.logoutButton {
+  min-height: 38px !important;
+  border-radius: 10px !important;
+  padding-inline: 1.1rem !important;
+  text-transform: none !important;
+  background: #ff6b5d !important;
+  box-shadow: 0 8px 20px rgba(255, 107, 93, 0.22) !important;
+}
+
+.homePage {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.meetContainer {
+  display: flex;
+  min-height: calc(100vh - 82px);
+  padding: clamp(1.5rem, 5vw, 5rem);
+  gap: clamp(2rem, 7vw, 8rem);
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+
+
+.leftPanel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.joinCard {
+  max-width: 520px;
+  padding: clamp(1.5rem, 4vw, 3.25rem);
+  border-radius: 28px;
+  background: white;
+  box-shadow: 0 24px 70px rgba(33, 43, 78, 0.12);
+}
+
+.joinEyebrow {
+  color: #6c63ff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.joinCard h1 {
+  margin: 0.65rem 0 0.45rem;
+  color: #101735;
+  font-size: clamp(2.4rem, 5vw, 4.7rem);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+  text-transform: capitalize;
+}
+
+.joinCard p {
+  margin: 1rem 0 1.5rem;
+  color: #6d7287;
+  line-height: 1.6;
+}
+
+.joinControls {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.joinControls .MuiButton-root {
+  height: 56px;
+  min-width: 92px;
+  border-radius: 12px;
+  background: #6c63ff;
+  box-shadow: 0 12px 24px rgba(108, 99, 255, 0.22);
+  text-transform: none;
+  font-weight: 800;
+}
+
+.rightPanel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rightPanel > img {
+  width: min(42vw, 620px);
+  max-height: 620px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 28px;
+  box-shadow: 0 30px 80px rgba(33, 43, 78, 0.18);
+}
+
+@media (max-width: 900px) {
+  .landingPageContainer {
+    overflow-y: auto;
+  }
+
+  .landingMainContainer {
+    height: auto;
+    min-height: calc(100vh - 96px);
+  }
+
+  .landingMainContainer>div:nth-child(2) {
+    display: none;
+  }
+
+  .meetContainer {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .leftPanel,
+  .rightPanel {
+    width: 100%;
+  }
+
+  .rightPanel > img {
+    width: 100%;
+  }
+}
+
+.historyPage {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 2rem clamp(1rem, 5vw, 5rem);
+  box-sizing: border-box;
+}
+
+.historyHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.historyHeader h1 {
+  margin: 0;
+  color: #101735;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  letter-spacing: -0.04em;
+}
+
+.historyHomeButton {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px !important;
+  color: #101735 !important;
+  background: white !important;
+  box-shadow: 0 10px 30px rgba(33, 43, 78, 0.1) !important;
+}
+
+.historyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.historyCard {
+  border-radius: 18px !important;
+  border: 1px solid rgba(108, 99, 255, 0.08) !important;
+  box-shadow: 0 16px 40px rgba(33, 43, 78, 0.08) !important;
+}
+
+.historyCardContent {
+  position: relative;
+  padding-right: 3.5rem !important;
+}
+
+.historyDeleteButton {
+  position: absolute !important;
+  top: 0.75rem;
+  right: 0.75rem;
+  color: #d14343 !important;
+  text-transform: none !important;
+}
+
+.historyError {
+  margin: 0 0 1rem;
+  color: #b42318;
+}
+
+.historyEmpty {
+  max-width: 480px;
+  margin: 15vh auto 0;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 20px;
+  background: white;
+  color: #6d7287;
+  box-shadow: 0 16px 40px rgba(33, 43, 78, 0.08);
+}
+
+.summaryPage {
+  min-height: 100vh;
+  padding: clamp(1rem, 5vw, 4rem);
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 90% 5%, rgba(108, 99, 255, 0.12), transparent 28rem),
+    #f5f7fb;
+}
+
+.summaryBackButton {
+  text-transform: none !important;
+  color: #4c4f68 !important;
+}
+
+.summaryContent {
+  width: min(820px, 100%);
+  margin: 1.5rem auto;
+}
+
+.summaryEyebrow {
+  color: #6c63ff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.summaryContent h1 {
+  margin: 0.5rem 0;
+  color: #101735;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  letter-spacing: -0.05em;
+}
+
+.summaryMeetingCode {
+  margin: 0 0 1.5rem;
+  color: #71768b;
+}
+
+.summaryCard {
+  margin: 1rem 0;
+  border-radius: 18px !important;
+  border: 1px solid rgba(108, 99, 255, 0.08) !important;
+  box-shadow: 0 16px 40px rgba(33, 43, 78, 0.08) !important;
+}
+
+.summaryCard h2 {
+  margin: 0 0 0.8rem;
+  color: #101735;
+  font-size: 1.2rem;
+}
+
+.summaryCard p {
+  color: #555b72;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.summaryList {
+  padding-left: 1.3rem;
+  color: #555b72;
+  line-height: 1.8;
+}
+
+.actionItemList {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.actionItemList li {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: #f7f7ff;
+  color: #6d7287;
+  font-size: 0.9rem;
+}
+
+.actionItemList li strong {
+  color: #101735;
+  font-size: 1rem;
+}
+
+.summaryMessage {
+  max-width: 700px;
+  margin: 20vh auto;
+  padding: 1.5rem;
+  border-radius: 16px;
+  background: white;
+  text-align: center;
+  color: #555b72;
+  box-shadow: 0 16px 40px rgba(33, 43, 78, 0.08);
+}
+
