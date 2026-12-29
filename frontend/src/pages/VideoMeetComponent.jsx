@@ -13,8 +13,9 @@ import StopScreenShareIcon from '@mui/icons-material/StopScreenShare'
 import ChatIcon from '@mui/icons-material/Chat'
 import LiveCaptions from "../components/LiveCaptions.jsx";
 import { useNavigate } from "react-router-dom";
+import server from '../environment.js';
 
-const server_url = import.meta.env.VITE_SERVER_URL || "http://localhost:3000";
+const server_url = import.meta.env.VITE_SERVER_URL || server; 
 
 var connections = {};
 var peerNegotiationStates = {};

@@ -3,11 +3,12 @@ import httpStatus from "http-status";
 import { useCallback, useContext, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { AuthContext } from "./AuthContextValue.js";
+import server from "../environment.js";
 
 export { AuthContext };
 
 const client = axios.create({
-    baseURL: import.meta.env.VITE_API_URL || "http://localhost:3000/api/v1/users"
+    baseURL: import.meta.env.VITE_API_URL || `${server}/api/v1/users` 
 })
 
 client.interceptors.request.use((config) => {
